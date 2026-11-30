@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "voidclient",
+  "version": "${version}",
+  "name": "VOID CLIENT",
+  "description": "Minimal dark PvP utility client with modular GUI, HUD and JSON config.",
+  "authors": ["Void Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.voidclient.VoidClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
