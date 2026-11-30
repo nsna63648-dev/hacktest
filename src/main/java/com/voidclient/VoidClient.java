@@ -1,4 +1,4 @@
-value) {
+public void setEnabled(boolean value) {
     if (value == enabled) return;
 
     if (value) {
